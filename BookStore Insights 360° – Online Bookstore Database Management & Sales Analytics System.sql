@@ -43,7 +43,7 @@ select * from books;
 select * from customers;
 SELECT * FROM orders;
 
-	
+---------------BASIC QUERIES QUESTIONS IN SQL PROJECT-----------------------	
 
 -- 1) Retrieve all books in the Fiction genre.
 
@@ -102,7 +102,7 @@ select sum(total_amount) as Revenue
 from orders;
 
 
-                  -----------------ADVANCE --- QUESTIONS --------------------------
+                  -----------------ADVANCE QUESTIONS IN SQL PROJECT--------------------------
 
 --1) Retrieve the total number of books sold fro each genre.
 
